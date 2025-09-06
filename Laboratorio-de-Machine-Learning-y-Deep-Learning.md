@@ -11,7 +11,7 @@ Durante este laboratorio, se abordan etapas principales y se resuelven preguntas
 
 Con el objetivo de identificar el modelo que mejor desempeño tiene y comprender como los cambios de variables afectan las predicciones.
 
-# Análisis preliminar del problema
+### Análisis preliminar del problema
 # Análisis exploratorio de datos (EDA)
 # Procesamiento de datos
 # Entrenamiento de modelos
