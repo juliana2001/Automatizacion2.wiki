@@ -1,3 +1,4 @@
+# Introducción:
 El presente laboratorio tiene como objetivo aplicar y repasar técnicas Machine Learning y Deep Learning para el análisis y clasificación de datos biomédicos, utilizando en este caso la base de datos de Breast Cancer Wisconsin, donde ha sido altamente empleado en la investigación sobre la detección temprana del cancer de mama.
 
 El cancer de mama es una de las enfermedades más comunes y de mayor impacto alrededor del mundo en la salud pública, por lo que poder apoyar en el diagnostico clínico es de gran relevancia. A partir de variables morfológicas extraídas de biopsias, esta base de datos permite diferenciar entre tumores benignos y malignos ayudando a la clasificación de estos.
