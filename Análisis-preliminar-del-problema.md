@@ -1,1 +1,0 @@
-Se trata de un problema de clasificación, ya que se predice una categoria que es el tipo de tumor.
